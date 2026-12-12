@@ -23,7 +23,7 @@ To store submissions, create a form at Formspree, Getform or Basin and paste its
 - [ ] More real activity photos for the six programs that show illustrated panels (`image: null`)
 - [ ] Official donation channels (the site intentionally lists none)
 - [ ] Formal vision statement and history, if the office wants them shown
-- [ ] Update `canonical` and `og:image` URLs in `index.html` to the final domain
+- [x] Canonical and social preview URLs set to https://cebu-caritas-inc.vercel.app
 
 ## Content sources
 - Organization, programs, assistance, contact and partners: https://cebucaritasinc.vercel.app/ and its subpages
